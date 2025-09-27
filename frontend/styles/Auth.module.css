@@ -1,0 +1,33 @@
+/* blobs */
+.blob {
+    position: absolute;
+    pointer-events: none;
+    opacity: 0.95;
+    z-index: 1;
+    width: 240px; /* adjust to match your figma scale */
+  }
+  
+  /* signin blobs */
+  .blobTopLeft {
+    top: 0;
+    left: 0;
+    transform: translate(-30%, -30%) rotate(0deg);
+  }
+  .blobBottomRight {
+    bottom: 0;
+    right: 0;
+    transform: translate(30%, 30%) rotate(180deg);
+  }
+  
+  /* signup blobs */
+  .blobTopRight {
+    top: 0;
+    right: 0;
+    transform: translate(30%, -30%) rotate(90deg);
+  }
+  .blobBottomLeft {
+    bottom: 0;
+    left: 0;
+    transform: translate(-30%, 30%) rotate(-90deg);
+  }
+  

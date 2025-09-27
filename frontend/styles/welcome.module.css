@@ -1,0 +1,68 @@
+.root {
+  position: relative;
+  min-height: 100vh;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+/* --- Shared screen styles --- */
+.screen {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 1s ease-out, transform 1s ease-out;
+}
+
+/* --- Screen 1 --- */
+.screen1 {
+  background: #ffffff;
+}
+
+.blob {
+  width: 320px; /* increase size of blob */
+  max-width: 70vw;
+  height: auto;
+}
+
+.logo {
+  position: absolute;
+  color: #ffffff; /* text overlay on blob */
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+
+/* --- Screen 2 --- */
+.screen2 {
+  background: #ffbd4b;
+  text-align: center;
+}
+
+.logoWhite {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.subtitle {
+  margin-top: 12px;
+  font-size: 1rem;
+  color: #ffffff;
+  font-weight: 600;
+  letter-spacing: 1.2px;
+}
+
+/* --- Responsiveness --- */
+@media (max-width: 768px) {
+  .blob {
+    width: 220px;
+  }
+  .logo, .logoWhite {
+    font-size: 1.8rem;
+  }
+}
