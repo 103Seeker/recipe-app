@@ -1,7 +1,9 @@
 // backend/app.js
+require("dotenv").config();
 const express = require("express");
 const mongoose = require("mongoose");
 const cors = require("cors");
+
 
 // Import routes
 const userRoutes = require("./routes/users");
@@ -21,19 +23,8 @@ mongoose.connect("mongodb://127.0.0.1:27017/recipesDB", {
   .then(() => console.log("✅ Connected to MongoDB"))
   .catch((err) => console.error("❌ MongoDB connection error:", err));
 
-/* ==========================
-   SCHEMAS & MODELS
-========================== */
-
-// Recipe schema
-const recipeSchema = new mongoose.Schema({
-  title: { type: String, required: true },
-  ingredients: { type: [String], required: true },
-  instructions: { type: String, required: true },
-  time: { type: String, required: true }
-});
-
-const Recipe = mongoose.model("Recipe", recipeSchema);
+// require Recipe model from models/Recipe.js
+const Recipe = require("./models/Recipe");
 
 /* ==========================
    ROUTES
